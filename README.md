@@ -14,13 +14,16 @@ Developed in a team of three students as part of the Data and Systems Engineerin
 
 The aim of this project was to work with different datasets, prepare the information for analysis and explore relationships between variables through data visualisation.
 
-The entire process is documented in a Jupyter Notebook, combining Python code, data transformations and graphical representations.
+We used Pandas to process and combine the datasets, and Matplotlib and Seaborn to explore and represent the information graphically.
+
+The entire process is documented in a Jupyter Notebook, combining Python code, data transformations and graphical outputs.
 
 ## Objectives
 
+- Explore and understand the original datasets.
 - Prepare and clean raw data.
-- Combine information from different datasets.
-- Explore patterns and relationships between variables.
+- Combine information from different data sources.
+- Identify patterns and relationships between variables.
 - Present the results through data visualisations.
 
 ---
@@ -29,9 +32,9 @@ The entire process is documented in a Jupyter Notebook, combining Python code, d
 
 ### 📁 01 — Data Preprocessing
 
-The first step was to prepare the original datasets before performing the analysis.
+Before starting the analysis, we prepared the original datasets using Pandas.
 
-Pandas was used to work with structured data, organise variables and transform the information into a suitable format for further analysis.
+This stage focuses on exploring the available information, working with structured data and transforming variables into a suitable format for further analysis.
 
 ![Pandas](https://img.shields.io/badge/Pandas-D4E5F7?style=flat-square)
 ![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-D4E5F7?style=flat-square)
@@ -41,20 +44,44 @@ Pandas was used to work with structured data, organise variables and transform t
 
 Different datasets were combined and organised to facilitate the analysis of the available information.
 
-This stage focuses on working with multiple data sources and preparing a common structure for data exploration.
+The goal was to bring together information from multiple sources and create a common structure that could be used to explore relationships between variables.
 
 ![Data Integration](https://img.shields.io/badge/Data%20Integration-F7D5E3?style=flat-square)
 ![Data Transformation](https://img.shields.io/badge/Data%20Transformation-F7D5E3?style=flat-square)
+![DataFrames](https://img.shields.io/badge/DataFrames-F7D5E3?style=flat-square)
 
 ### 📁 03 — Data Analysis & Visualization
 
-Once the data was prepared, we explored the information using graphical representations to identify patterns and relationships between variables.
+Once the data was prepared, we explored the information to identify patterns and relationships between variables.
 
-Matplotlib and Seaborn were used to create and present the visualisations within the notebook.
+Matplotlib and Seaborn were used to create graphical representations, making the data easier to explore and interpret.
 
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-E5DAF5?style=flat-square)
 ![Seaborn](https://img.shields.io/badge/Seaborn-E5DAF5?style=flat-square)
 ![EDA](https://img.shields.io/badge/Exploratory%20Data%20Analysis-E5DAF5?style=flat-square)
+
+---
+
+## Data analysis
+
+The notebook covers the following stages of the data analysis process:
+
+| Stage | Description |
+| :--- | :--- |
+| Data Exploration | Initial exploration of the datasets, their structure and variables. |
+| Data Cleaning | Preparation and transformation of the original data. |
+| Data Integration | Combination of information from different datasets. |
+| Exploratory Data Analysis | Exploration of patterns and relationships between variables. |
+| Data Visualization | Graphical representation of the information using Matplotlib and Seaborn. |
+
+## Tools & Libraries
+
+| Library | Purpose |
+| :--- | :--- |
+| Pandas | Data manipulation, preprocessing and dataset integration. |
+| Matplotlib | Creation and customisation of graphical representations. |
+| Seaborn | Statistical data visualisation and exploration of relationships. |
+| Jupyter Notebook | Interactive development and documentation of the analysis. |
 
 ---
 
@@ -69,7 +96,7 @@ Data-Analysis-and-Visualization/
 
 ## Notebook
 
-The notebook contains the implementation of the different stages of the project, from data preparation to the final visualisations.
+The complete analysis is available in a Jupyter Notebook, including Python code, data transformations and graphical outputs.
 
 [View Jupyter Notebook](./Pandas.ipynb)
 
@@ -107,4 +134,14 @@ Run the notebook cells in order. Make sure any external datasets referenced in t
 
 ## Technologies
 
-`Python` · `Pandas` · `Matplotlib` · `Seaborn` · `Jupyter Notebook`
+**Data Processing**
+
+`Python` · `Pandas` · `DataFrames`
+
+**Data Analysis & Visualization**
+
+`Exploratory Data Analysis` · `Matplotlib` · `Seaborn`
+
+**Development Environment**
+
+`Jupyter Notebook` · `Git` · `GitHub`
