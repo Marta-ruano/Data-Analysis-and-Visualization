@@ -14,7 +14,7 @@ Completed as part of the Data and Systems Engineering degree at Universidad Poli
 
 ## Project workflow
 
-### 🗂️ 01 — Data Preprocessing
+### 01 — Data Preprocessing
 
 Preparing, cleaning and transforming raw data for further analysis.
 
@@ -22,7 +22,7 @@ Preparing, cleaning and transforming raw data for further analysis.
 ![DataFrames](https://img.shields.io/badge/DataFrames-D4E5F7?style=flat-square)
 ![Data Transformation](https://img.shields.io/badge/Data%20Transformation-D4E5F7?style=flat-square)
 
-### 🔗 02 — Data Integration
+### 02 — Data Integration
 
 Combining and organising multiple datasets to facilitate analysis.
 
@@ -30,7 +30,7 @@ Combining and organising multiple datasets to facilitate analysis.
 ![Data Manipulation](https://img.shields.io/badge/Data%20Manipulation-F7D5E3?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-F7D5E3?style=flat-square)
 
-### 📊 03 — Data Visualization
+### 03 — Data Visualization
 
 Exploring patterns and relationships through graphical representations.
 
@@ -42,7 +42,7 @@ Exploring patterns and relationships through graphical representations.
 
 ## Project structure
 
-### 📓 [Pandas.ipynb](./Pandas.ipynb)
+### [Pandas.ipynb](./Pandas.ipynb)
 
 Jupyter Notebook containing the data processing, analysis and visualizations.
 
